@@ -1,0 +1,131 @@
+# ==========================================
+# MATLAB temporary and autosave files
+# ==========================================
+
+*.asv
+*.m~
+*.autosave
+*.slxc
+*.slx.original
+*.mdl.original
+*.mexw64
+*.mexa64
+*.mexmaci64
+*.mexmaca64
+
+slprj/
+codegen/
+MATLAB_Crash_Dump*
+matlab_crash_dump*
+java.log.*
+
+# ==========================================
+# Generated MATLAB figures
+# ==========================================
+
+*.fig
+
+# Duplicate PDF figures
+/figuras/**/*.pdf
+
+# ==========================================
+# Development and preliminary tests
+# ==========================================
+
+/tests/
+
+/experiments/testClosedLoopDynamicMATLAB.m
+/experiments/testClosedLoopMATLAB.m
+/experiments/testClosedLoopCoppeliaSim.m
+
+/diagnoseHOCBFFailure.m
+
+# ==========================================
+# Preliminary experimental results
+# ==========================================
+
+/results/MATLAB/
+/figuras/hocbf_analysis/failure_diagnosis/
+
+# Individual experiment plots
+/results/**/navigation.png
+/results/**/control_performance.png
+/results/**/acceleration_tracking.png
+/results/**/backup_rollout.png
+
+# ==========================================
+# Large raw video recordings
+# ==========================================
+
+*.avi
+*.mp4
+*.mov
+*.mkv
+
+# GIF demonstrations are intentionally retained
+
+# ==========================================
+# CoppeliaSim temporary files
+# ==========================================
+
+*.ttt~
+*.ttm~
+*.bak
+
+# ==========================================
+# Logs and temporary directories
+# ==========================================
+
+*.log
+*.tmp
+*.temp
+
+temp/
+tmp/
+cache/
+
+# ==========================================
+# IDE and editor configuration
+# ==========================================
+
+.vscode/
+.idea/
+.history/
+
+# ==========================================
+# Operating system files
+# ==========================================
+
+.DS_Store
+Thumbs.db
+desktop.ini
+ehthumbs.db
+$RECYCLE.BIN/
+
+# ==========================================
+# Local environment and credentials
+# ==========================================
+
+.env
+.env.*
+!.env.example
+
+# ==========================================
+# Important research files to retain
+# ==========================================
+
+# Do not globally ignore .mat files.
+# They contain calibration and experimental data.
+
+!config/wheelCalibration.mat
+!results/**/results.mat
+!results/**/summary.csv
+!results/**/experiment_summary.csv
+!figuras/figure_sources.csv
+!figuras/offline_intersample_recomputed.mat
+
+# Preserve research documentation
+!docs/*.pdf
+
+# Preserve simulation demonstrations
+!media/*.gif

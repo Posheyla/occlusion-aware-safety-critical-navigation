@@ -36,7 +36,7 @@ Kim et al. (2026), adapted to a MATLAB-based control architecture and
 evaluated using an omnidirectional mobile robot in CoppeliaSim.
 
 <p align="center">
-  <img src="figuras/CoppeliaSim.png" width="85%"
+  <img src="figures/CoppeliaSim.png" width="85%"
        alt="CoppeliaSim simulation environment">
 </p>
 

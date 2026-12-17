@@ -105,8 +105,8 @@ approximation. Its facets are propagated over a finite prediction horizon
 to account for the potential motion of hidden dynamic obstacles.
 
 <p align="center">
-  <img src="figuras/01_occlusion_geometry.png" width="48%">
-  <img src="figuras/02_reachable_occupancy.png" width="48%">
+  <img src="figures/01_occlusion_geometry.png" width="48%">
+  <img src="figures/02_reachable_occupancy.png" width="48%">
 </p>
 
 The main simulation uses geometric line-of-sight visibility and
@@ -128,7 +128,7 @@ A terminal constraint is included to evaluate the recoverability margin
 at the end of the prediction horizon.
 
 <p align="center">
-  <img src="figuras/03_backup_rollout.png" width="85%">
+  <img src="figures/03_backup_rollout.png" width="85%">
 </p>
 
 ### 4. Quadratic Programming-Based Safety Filter
@@ -182,7 +182,7 @@ The procedure:
 6. Evaluates the refined control input on the fine verification grid.
 
 <p align="center">
-  <img src="figuras/12_offline_intersample_recomputed.png" width="85%">
+  <img src="figures/12_offline_intersample_recomputed.png" width="85%">
 </p>
 
 The original backup discretization uses a 50 ms timestep, while the
@@ -200,7 +200,7 @@ into the closed-loop CoppeliaSim controller in this repository.**
 ## Control Architecture
 
 <p align="center">
-  <img src="figuras/13_control_architecture.png" width="90%">
+  <img src="figures/13_control_architecture.png" width="90%">
 </p>
 
 The overall control architecture integrates:
@@ -274,28 +274,28 @@ five pedestrian emergence configurations.
 ### Navigation and Safety Intervention
 
 <p align="center">
-  <img src="figuras/04_navigation_and_intervention.png" width="90%">
+  <img src="figures/04_navigation_and_intervention.png" width="90%">
 </p>
 
 ### Comparative Trajectories and Clearance
 
 <p align="center">
-  <img src="figuras/06_comparative_trajectories.png" width="48%">
-  <img src="figuras/07_clearance_comparison.png" width="48%">
+  <img src="figures/06_comparative_trajectories.png" width="48%">
+  <img src="figures/07_clearance_comparison.png" width="48%">
 </p>
 
 ### Safety and Anticipation
 
 <p align="center">
-  <img src="figuras/08_minimum_clearance.png" width="48%">
-  <img src="figuras/09_anticipation.png" width="48%">
+  <img src="figures/08_minimum_clearance.png" width="48%">
+  <img src="figures/09_anticipation.png" width="48%">
 </p>
 
 ### Computational Performance and Goal Completion
 
 <p align="center">
-  <img src="figuras/10_computational_performance.png" width="48%">
-  <img src="figuras/11_goal_completion.png" width="48%">
+  <img src="figures/10_computational_performance.png" width="48%">
+  <img src="figures/11_goal_completion.png" width="48%">
 </p>
 
 The experiments investigate the trade-off between anticipatory safety
